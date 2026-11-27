@@ -48,6 +48,7 @@
 html {
   scroll-behavior: smooth;
   -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
 }
 
 body {
@@ -601,7 +602,7 @@ textarea {
   z-index: 3;
   padding-top: calc(var(--header-h) + 4rem);
   /* extra bottom clearance so CTA buttons don't crowd the dot strip */
-  padding-bottom: clamp(4.5rem, 8vw, 7rem);
+  padding-bottom: clamp(5.25rem, 8.5vw, 7.5rem);
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
@@ -1681,7 +1682,9 @@ textarea {
 }
 
 /* Prevent translated pre-animation elements from causing horizontal overflow */
-section {
+main,
+section,
+footer {
   overflow-x: clip;
 }
 
@@ -1825,6 +1828,10 @@ section {
 
   /* ── Hero pagination: center dots on mobile ── */
   .hero-pagination-bar {
+    justify-content: center;
+  }
+
+  .hero-dots {
     justify-content: center;
   }
 
