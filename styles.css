@@ -125,15 +125,15 @@ textarea {
 .section-title {
   margin: 0 0 1.75rem;
   font-family: var(--font-display);
-  font-size: clamp(2rem, 3.6vw, 3rem);
-  font-weight: 500;
-  line-height: 1.16;
+  font-size: clamp(1.65rem, 3.3vw, 2.85rem);
+  font-weight: 400;
+  line-height: 1.18;
   letter-spacing: -0.015em;
 }
 
 .section-title span {
   color: var(--ink-secondary);
-  font-weight: 600;
+  font-weight: 500;
 }
 
 .section-intro {
@@ -616,9 +616,9 @@ textarea {
 .hero-title {
   margin: 0 0 1.65rem;
   font-family: var(--font-display);
-  font-size: clamp(2.35rem, 4.8vw, 4.1rem);
-  font-weight: 500;
-  line-height: 1.12;
+  font-size: clamp(1.75rem, 4.4vw, 3.85rem);
+  font-weight: 400;
+  line-height: 1.15;
   letter-spacing: -0.02em;
   color: var(--ink-inverse);
   text-shadow: 0 2px 24px rgba(0, 0, 0, 0.25);
@@ -626,7 +626,7 @@ textarea {
 
 .hero-title span {
   color: #ead8c7;
-  font-weight: 600;
+  font-weight: 500;
 }
 
 .hero-lead {
@@ -1800,9 +1800,26 @@ footer {
     padding-left: 0;
   }
 
-  /* ── Hero: hide lead text so full image shows ── */
+  /* ── Hero: lighter mobile scale & single-row dots ── */
+  .hero-title {
+    font-size: clamp(1.6rem, 6.2vw, 1.95rem);
+    line-height: 1.18;
+    margin-bottom: 1.35rem;
+  }
+
   .hero-lead {
     display: none;
+  }
+
+  .hero-actions {
+    gap: 0.75rem;
+  }
+
+  .hero-actions .btn {
+    padding: 0.82rem 1.4rem;
+    font-size: 0.86rem;
+    font-weight: 400;
+    letter-spacing: 0.02em;
   }
 
   /* ── Vision: show mobile summary, hide full prose by default ── */
@@ -1826,13 +1843,23 @@ footer {
     margin-bottom: 1.5rem;
   }
 
-  /* ── Hero pagination: center dots on mobile ── */
+  /* ── Hero pagination: center dots on one row on mobile ── */
   .hero-pagination-bar {
     justify-content: center;
   }
 
   .hero-dots {
     justify-content: center;
+    gap: 0.42rem;
+  }
+
+  .hero-dot {
+    width: 20px;
+    height: 4px;
+  }
+
+  .hero-dot.is-active {
+    width: 34px;
   }
 
   /* ── Scroll animations: tighten translate so off-screen elements
